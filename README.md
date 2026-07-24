@@ -1,6 +1,6 @@
 # Shop Swift - Premium E-commerce Platform
 
-![Shop Swift Banner](public/images/logo.png)
+![Shop Swift Banner](frontend/public/images/logo.png)
 
 [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
 [![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
@@ -13,6 +13,7 @@
 ## 🚀 Key Features
 
 ### 🛒 Shopping Experience
+
 - **Premium UI/UX**: High-end "Obsidian Dark" design system with deep, sleek backgrounds, smooth micro-animations, and a cohesive modern aesthetic.
 - **Dynamic Catalog**: Real-time product synchronization, ensuring stock levels and prices are always accurate.
 - **Multi-Currency Support**: Real-time exchange rate integration via ExchangeRate-API for dynamic localized pricing.
@@ -20,11 +21,13 @@
 - **Interactive Product Details**: Multi-image galleries, detailed specifications, and integrated quantity selectors.
 
 ### 📦 Order & Checkout
+
 - **Unified Checkout**: A streamlined checkout process capturing customer details with built-in validation.
 - **Order Tracking**: Personalized order history for users to monitor fulfillment status (Pending, Shipped, Delivered).
 - **Secure Payments**: Integrated instructions for local payment methods with manual verification workflows.
 
 ### 🛡️ Admin Control Panel
+
 - **Analytics Dashboard**: Comprehensive data visualization using Recharts to monitor sales, revenue, and user engagement.
 - **Inventory & Category Management**: Dashboard for adding, editing, tracking products and categories.
 - **Drag-and-Drop Reordering**: Intuitively reorder product images and category lists using built-in drag-and-drop functionality.
@@ -50,6 +53,7 @@
 ## ⚙️ Getting Started
 
 ### Prerequisites
+
 - Node.js (v16 or higher)
 - Firebase Project
 - Cloudinary Account (for image uploads)
@@ -57,21 +61,22 @@
 ### Installation
 
 1. **Clone the repository:**
+
    ```bash
    git clone https://github.com/yourusername/shop-swift.git
    ```
-
 2. **Install dependencies:**
+
    ```bash
    npm run install:all
    ```
-
 3. **Environment Setup:**
+
    - **Backend**: Create a `.env` file in the `backend` directory and add your Firebase credentials. Place your `serviceAccountKey.json` inside the `backend` folder.
    - **Frontend**: Create a `.env` file in the `frontend` directory for any necessary frontend configurations.
-
 4. **Run the application:**
    Start both the frontend and backend servers simultaneously with a single command from the root directory:
+
    ```bash
    npm run dev
    ```
@@ -94,6 +99,7 @@ Shop Swift/
 ## ✨ Design Philosophy
 
 Shop Swift is built with an **Aesthetic-Forward** approach, adopting the custom **"Obsidian Dark"** design system:
+
 - **Depth and Contrast**: Utilizing deep slate backgrounds (`--surface-lowest`) contrasted by vibrant primary accents.
 - **Glassmorphism & Shadows**: Utilizing subtle borders and soft shadows to establish visual hierarchy without clutter.
 - **Micro-interactions**: Hover states and transition animations that make the app feel tactile and responsive.
