@@ -1,0 +1,78 @@
+/* ========== LOGIN PAGE — Minimalist Redesign ========== */
+
+.login-page {
+  background-color: var(--background);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  padding: 20px;
+}
+
+.login-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top right, rgba(24, 24, 27, 0.05), transparent 50%),
+              radial-gradient(circle at bottom left, rgba(24, 24, 27, 0.05), transparent 50%);
+  z-index: 0;
+}
+
+.glass-card {
+  position: relative;
+  z-index: 1;
+  background: var(--surface);
+  border-radius: var(--radius-2xl);
+  color: var(--text-main);
+  box-shadow: var(--shadow-xl);
+  border: 1px solid var(--border);
+}
+
+.login-title {
+  font-size: 28px;
+  margin-bottom: 8px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.login-subtext {
+  font-size: 15px;
+  margin-bottom: 32px;
+  color: var(--text-secondary);
+}
+
+.login-button {
+  width: 100%;
+  padding: 14px 24px;
+  font-size: 15px;
+  font-weight: 600;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all var(--duration-normal) var(--ease-out);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.login-button:hover {
+  background: #000;
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.login-button img {
+  width: 20px;
+  height: 20px;
+}
+
+@media (max-width: 480px) {
+  .glass-card {
+    padding: 32px 24px;
+  }
+}

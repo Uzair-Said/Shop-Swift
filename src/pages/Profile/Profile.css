@@ -1,0 +1,255 @@
+/* ========== PROFILE PAGE — Minimalist Redesign ========== */
+
+.profile-container {
+  max-width: 960px;
+  margin: var(--space-xl) auto var(--space-3xl);
+  padding: 0 40px;
+  min-height: 70vh;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 32px;
+  background: var(--surface);
+  border-radius: var(--radius-xl);
+  box-shadow: none;
+  margin-bottom: var(--space-xl);
+  border: 1px solid var(--border);
+}
+
+.profile-avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: var(--radius-full);
+  object-fit: cover;
+  border: 1px solid var(--border);
+  box-shadow: none;
+  background: var(--background);
+}
+
+.profile-info h2 {
+  font-size: 24px;
+  color: var(--text-main);
+  margin-bottom: 4px;
+  letter-spacing: -0.02em;
+}
+
+.profile-info p {
+  color: var(--text-secondary);
+  font-size: 15px;
+}
+
+.profile-content {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 24px;
+}
+
+@media (max-width: 900px) {
+  .profile-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+.profile-section {
+  background: var(--surface);
+  padding: 32px;
+  border-radius: var(--radius-xl);
+  box-shadow: none;
+  border: 1px solid var(--border);
+}
+
+.profile-section h3 {
+  font-size: 20px;
+  color: var(--text-main);
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.section-desc {
+  color: var(--text-secondary);
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+/* Form Styles */
+.shipping-form-profile .form-group {
+  margin-bottom: 16px;
+}
+
+.shipping-form-profile label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 6px;
+}
+
+.shipping-form-profile input,
+.shipping-form-profile textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-family: inherit;
+  font-size: 14px;
+  transition: all var(--duration-fast) ease;
+  background-color: var(--background);
+  color: var(--text-main);
+}
+
+.shipping-form-profile input:focus,
+.shipping-form-profile textarea:focus {
+  outline: none;
+  border-color: var(--border-hover);
+  background-color: var(--background);
+}
+
+.shipping-form-profile textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.save-btn {
+  width: 100%;
+  padding: 14px;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--duration-normal) var(--ease-out);
+}
+
+.save-btn:hover {
+  background: #000;
+  transform: translateY(-1px);
+}
+
+/* Wishlist Styles */
+.wishlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.wishlist-card {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: none;
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  transition: border-color var(--duration-fast) ease;
+}
+
+.wishlist-card:hover {
+  border-color: var(--border-hover);
+}
+
+.wishlist-img {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--background);
+}
+
+.wishlist-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 16px;
+  transition: transform 0.6s var(--ease-out);
+}
+
+.wishlist-card:hover .wishlist-img img {
+  transform: scale(1.05);
+}
+
+.wishlist-details {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.wishlist-details h4 {
+  font-size: 14px;
+  color: var(--text-main);
+  font-weight: 600;
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.wishlist-details .price {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+
+.wishlist-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.wishlist-actions button {
+  flex: 1;
+  padding: 8px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--duration-fast) ease;
+  border: none;
+}
+
+.add-cart-btn {
+  background: var(--primary);
+  color: white;
+}
+
+.add-cart-btn:hover {
+  background: #000;
+}
+
+.remove-btn {
+  background: #fef2f2;
+  color: var(--danger);
+  border: 1px solid #fecaca;
+}
+
+.remove-btn:hover {
+  background: #fee2e2;
+}
+
+.empty-wishlist {
+  text-align: center;
+  padding: 40px;
+  color: var(--text-secondary);
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+}
+
+@media screen and (max-width: 768px) {
+  .profile-container {
+    padding: 0 20px;
+  }
+  .profile-header {
+    flex-direction: column;
+    text-align: center;
+    padding: 24px;
+  }
+}

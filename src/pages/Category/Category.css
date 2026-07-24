@@ -1,0 +1,5 @@
+/* Category styles are now inherited from global index.css, App.css, and Home.css (glass-card, product-card, featured-grid) */
+.category_page {
+  width: 100%;
+}
+
