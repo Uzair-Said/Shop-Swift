@@ -1,0 +1,37 @@
+{
+  "nav": {
+    "home": "Home",
+    "shop": "Shop",
+    "contact": "Contact",
+    "my_orders": "My Orders",
+    "admin": "Admin",
+    "search_placeholder": "Search Products...",
+    "search": "Search"
+  },
+  "home": {
+    "welcome": "Welcome to Shop Swift",
+    "new_arrivals": "NEW ARRIVALS",
+    "featured": "FEATURED PRODUCTS",
+    "add_to_cart": "Add to cart",
+    "out_of_stock": "Out of Stock",
+    "free_shipping": "Free Shipping",
+    "order_above": "Order above $1000",
+    "return_refund": "Return & Refund",
+    "money_back": "Money Back Guarantee",
+    "member_discount": "Member Discount",
+    "on_every_order": "On every order",
+    "customer_support": "Customer Support",
+    "support_247": "Every Time Call Support"
+  },
+  "shop": {
+    "title": "Shop",
+    "home_shop": "Home . Shop",
+    "filters": "Filters",
+    "categories": "Categories",
+    "all": "All",
+    "price_range": "Price Range",
+    "products": "Products",
+    "no_products": "No products found matching your criteria.",
+    "clear_filters": "Clear Filters"
+  }
+}

@@ -61,31 +61,20 @@
    git clone https://github.com/yourusername/shop-swift.git
    ```
 
-2. **Install frontend dependencies:**
+2. **Install dependencies:**
    ```bash
-   npm install
+   npm run install:all
    ```
 
-3. **Install backend dependencies:**
-   ```bash
-   cd backend
-   npm install
-   ```
-
-4. **Environment Setup:**
+3. **Environment Setup:**
    - **Backend**: Create a `.env` file in the `backend` directory and add your Firebase credentials. Place your `serviceAccountKey.json` inside the `backend` folder.
-   - **Frontend**: Create a `.env` file in the root directory for any necessary frontend configurations.
+   - **Frontend**: Create a `.env` file in the `frontend` directory for any necessary frontend configurations.
 
-5. **Run the application:**
-   - **Start Backend:**
-     ```bash
-     cd backend
-     node server.js
-     ```
-   - **Start Frontend:**
-     ```bash
-     npm start
-     ```
+4. **Run the application:**
+   Start both the frontend and backend servers simultaneously with a single command from the root directory:
+   ```bash
+   npm run dev
+   ```
 
 ---
 
@@ -93,17 +82,11 @@
 
 ```text
 Shop Swift/
-├── backend/          # Node.js Express server handling API requests & Firebase Admin
-├── public/           # Static assets
-└── src/
-    ├── assets/       # Global assets, images, and brand iconography
-    ├── components/   # Reusable UI components (Admin, Layout, UI elements)
-    ├── context/      # React Context providers (User, Cart, Product, Settings)
-    ├── pages/        # Page-level components (Home, Shop, Cart, Admin, etc.)
-    ├── services/     # External service integrations (API calls)
-    ├── App.js        # Global state and main application wrapper
-    ├── index.js      # Entry point
-    └── index.css     # Global theme and design tokens
+├── package.json      # Root configuration (concurrent execution commands)
+├── frontend/         # React application
+│   ├── public/       # Static assets
+│   └── src/          # Components, Contexts, Pages, Services, Styles
+└── backend/          # Node.js Express server & Firebase Admin
 ```
 
 ---

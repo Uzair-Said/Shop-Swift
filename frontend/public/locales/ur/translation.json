@@ -1,0 +1,37 @@
+{
+  "nav": {
+    "home": "ہوم",
+    "shop": "شاپ",
+    "contact": "رابطہ کریں",
+    "my_orders": "میرے آرڈرز",
+    "admin": "ایڈمن",
+    "search_placeholder": "مصنوعات تلاش کریں...",
+    "search": "تلاش کریں"
+  },
+  "home": {
+    "welcome": "شاپ سوئفٹ میں خوش آمدید",
+    "new_arrivals": "نئی مصنوعات",
+    "featured": "نمایاں مصنوعات",
+    "add_to_cart": "کارٹ میں شامل کریں",
+    "out_of_stock": "اسٹاک ختم",
+    "free_shipping": "مفت شپنگ",
+    "order_above": "$1000 سے اوپر کے آرڈر پر",
+    "return_refund": "واپسی اور رقم کی واپسی",
+    "money_back": "پیسے واپس کرنے کی ضمانت",
+    "member_discount": "ممبر ڈسکاؤنٹ",
+    "on_every_order": "ہر آرڈر پر",
+    "customer_support": "کسٹمر سپورٹ",
+    "support_247": "ہر وقت کال سپورٹ"
+  },
+  "shop": {
+    "title": "شاپ",
+    "home_shop": "ہوم . شاپ",
+    "filters": "فلٹرز",
+    "categories": "اقسام",
+    "all": "تمام",
+    "price_range": "قیمت کی حد",
+    "products": "مصنوعات",
+    "no_products": "آپ کے معیار کے مطابق کوئی مصنوعات نہیں ملیں۔",
+    "clear_filters": "فلٹرز صاف کریں"
+  }
+}
